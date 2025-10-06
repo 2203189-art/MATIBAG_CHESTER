@@ -10,7 +10,7 @@ function MyForm() {
 
   return (
     <form>
-      <label>Enter your name:
+      <label>Enter your full name:
         <input
           type="text" 
           value={name}
@@ -25,4 +25,6 @@ function MyForm() {
 createRoot(document.getElementById('root')).render(
   <MyForm />
 );
+
+export default MyForm;
 

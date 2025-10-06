@@ -15,7 +15,7 @@ function MyForm() {
 
   return (
     <form onSubmit={handleSubmit}>
-      <label>Enter your name:
+      <label>Enter your full name:
         <input
           type="text" 
           value={name}
@@ -31,3 +31,4 @@ createRoot(document.getElementById('root')).render(
   <MyForm />
 );
 
+export default MyForm;

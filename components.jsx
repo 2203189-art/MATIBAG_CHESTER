@@ -1,3 +1,4 @@
+import { createRoot } from 'react-dom/client'
 function Car(props) {
   return (
     <h2>I am a {props.brand}!</h2>
@@ -9,7 +10,7 @@ function Garage() {
     <>
       <h1>Who lives in my Garage?</h1>
       <Car brand="Ford" />
-      <Car brand="BMW" />
+      <Car brand="toyota"/>
     </>
   );
 }
@@ -17,4 +18,4 @@ function Garage() {
 createRoot(document.getElementById('root')).render(
   <Garage />
 );
-
+export default Garage;  
